@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Finance Tracker</title>
+    <link rel="stylesheet" href="/webapp/styles.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <div id="app">
+        <!-- Header -->
+        <div class="header">
+            <h1 id="page-title">Overview</h1>
+        </div>
+
+        <!-- Content Area -->
+        <div id="content" class="content">
+            <!-- Pages will be loaded here -->
+        </div>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <button class="nav-item active" data-page="overview">
+                <span class="icon">📊</span>
+                <span class="label">Overview</span>
+            </button>
+            <button class="nav-item" data-page="spending">
+                <span class="icon">💰</span>
+                <span class="label">Spending</span>
+            </button>
+            <button class="nav-item" data-page="budgets">
+                <span class="icon">🎯</span>
+                <span class="label">Budgets</span>
+            </button>
+            <button class="nav-item" data-page="receipts">
+                <span class="icon">🧾</span>
+                <span class="label">Receipts</span>
+            </button>
+        </nav>
+    </div>
+
+    <script src="/webapp/app.js"></script>
+</body>
+</html>

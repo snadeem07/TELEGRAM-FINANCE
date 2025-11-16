@@ -1,0 +1,18 @@
+runtime: python311
+entrypoint: gunicorn -b :$PORT main:app
+
+instance_class: F1
+
+automatic_scaling:
+  min_instances: 0
+  max_instances: 1
+  target_cpu_utilization: 0.65
+
+env_variables:
+  PYTHONUNBUFFERED: "1"
+
+# Note: Set these in Google Cloud Console for security
+# - DATABASE_URL
+# - TELEGRAM_BOT_TOKEN
+# - GEMINI_API_KEY
+# - WEBHOOK_SECRET

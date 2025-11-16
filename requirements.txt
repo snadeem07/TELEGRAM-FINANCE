@@ -1,0 +1,23 @@
+# Flask and App Engine
+Flask==3.0.0
+gunicorn==21.2.0
+
+# Database
+psycopg2-binary==2.9.9
+SQLAlchemy==2.0.23
+
+# Telegram Bot
+python-telegram-bot==20.7
+
+# Google Cloud
+google-cloud-aiplatform==1.38.1
+google-generativeai==0.3.2
+
+# Utilities
+python-dotenv==1.0.0
+requests==2.31.0
+Pillow==10.1.0
+python-dateutil==2.8.2
+
+# Security
+cryptography==41.0.7
